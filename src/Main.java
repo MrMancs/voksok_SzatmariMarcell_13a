@@ -5,6 +5,10 @@ import java.io.IOException;
 
 public class Main {
 
+    public static boolean isRunningTest = false;
+
+    public static final String testParty = "FITTY";
+
     private static Election handler;
 
     private static void debugger(){
@@ -26,7 +30,7 @@ public class Main {
 
         Scanner in = new Scanner(System.in);
         System.out.println("4. feladat: Kérek egy induló szervezetet: ");
-        String szervezet = in.nextLine();
+        String szervezet = isRunningTest ? testParty : in.nextLine();
         int countF = handler.countF(szervezet);
         System.out.println(szervezet + " " + countF + " szavatot kapott");
 
