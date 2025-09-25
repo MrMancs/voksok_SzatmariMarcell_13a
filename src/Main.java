@@ -11,11 +11,22 @@ public class Main {
         int i = 0;
     }
 
-    public static void main(String[] args) {
+    public static void main(String[] args) throws FileNotFoundException {
         handler = new Election();
 
         System.out.println("1. feladat: Voksok: ✅");
+        System.out.println();
 
-        System.out.println("2. feladat: ");
+        handler.readFile("files/voksok.txt");
+        System.out.println("2. feladat: adatok tárolva: ✅");
+        System.out.println();
+
+        System.out.println("3. feladat: " + handler.getSzavazatok().size() + " polgár szavazott: ✅" );
+        System.out.println();
+
+        Scanner in = new Scanner(System.in);
+        System.out.println("4. feladat: Kérek egy induló szervezetet: ");
+
+        debugger();
     }
 }
