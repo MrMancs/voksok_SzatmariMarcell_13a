@@ -26,6 +26,9 @@ public class Main {
 
         Scanner in = new Scanner(System.in);
         System.out.println("4. feladat: Kérek egy induló szervezetet: ");
+        String szervezet = in.nextLine();
+        int countF = handler.countF(szervezet);
+        System.out.println(szervezet + " " + countF + " szavatot kapott");
 
         debugger();
     }
